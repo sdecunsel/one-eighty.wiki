@@ -6,3 +6,6 @@ Current roadmap:
 * Read .OBJ files
 * Extract a single object from a .OBJ file
 * Save the extracted object in a separated .OBJ file
+
+Contributors:
+* Sébastien de Cunsel (France)
