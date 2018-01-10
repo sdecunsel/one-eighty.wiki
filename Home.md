@@ -3,7 +3,7 @@ Welcome to the one-eighty wiki!
 This project was created to make a technical demonstrator based on meshed objects editing and rendering.
 
 Current roadmap:
-* Read .OBJ files
+* Read .OBJ files (groups, vertex and faces only)
 * Extract a single object from a .OBJ file
 * Save the extracted object in a separated .OBJ file
 
